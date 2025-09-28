@@ -1,0 +1,7 @@
+echo "# my-project-portfolio" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/ibraheemkhan890/my-project-portfolio.git
+git push -u origin main
